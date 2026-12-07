@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Task 6: SQLite Basics"
+            android:textSize="24sp"
+            android:textStyle="bold"/>
+
+        <Button
+            android:id="@+id/btnCreate"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Create Table"/>
+
+        <Button
+            android:id="@+id/btnInsert"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Insert 4 Students"/>
+
+        <Button
+            android:id="@+id/btnCount"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Count Records"/>
+
+        <Button
+            android:id="@+id/btnBad"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Bad SQL"/>
+
+        <Button
+            android:id="@+id/btnWithoutTransaction"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Without Transaction"/>
+
+        <Button
+            android:id="@+id/btnWithTransaction"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="With Transaction"/>
+
+        <Button
+            android:id="@+id/btnDrop"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Delete Database"/>
+
+        <Button
+            android:id="@+id/btnCourses"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Create and Count Courses"/>
+
+        <Button
+            android:id="@+id/btnClearOutput"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Clear Output"/>
+
+        <TextView
+            android:id="@+id/tvOutput"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:padding="8dp"
+            android:textSize="16sp"/>
+
+    </LinearLayout>
+</ScrollView>

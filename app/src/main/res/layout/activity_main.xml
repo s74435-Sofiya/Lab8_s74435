@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Storage Lab"
+            android:textSize="24sp"
+            android:textStyle="bold"/>
+
+        <Button
+            android:id="@+id/btnTask2"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Task 2: File Storage"/>
+
+        <Button
+            android:id="@+id/btnNoteManager"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Mini Note Manager"/>
+
+        <Button
+            android:id="@+id/btnTask3"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Task 3: Shared Storage"/>
+
+        <Button
+            android:id="@+id/btnTask4"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Task 4: SharedPreferences"/>
+
+        <Button
+            android:id="@+id/btnTask5"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Task 5: Jetpack DataStore"/>
+
+        <Button
+            android:id="@+id/btnTask6"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Task 6: SQLite Basics"/>
+
+        <Button
+            android:id="@+id/btnTask7"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Task 7: SQLite CRUD"/>
+
+        <Button
+            android:id="@+id/btnTask8"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Task 8: Cursor"/>
+
+        <Button
+            android:id="@+id/btnTask9"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Task 9: SQL Import"/>
+
+        <Button
+            android:id="@+id/btnTask10"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Task 10: Room Database"/>
+
+        <Button
+            android:id="@+id/btnTask11"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Task 11: CampusNotes"/>
+
+    </LinearLayout>
+</ScrollView>
